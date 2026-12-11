@@ -151,7 +151,7 @@ Acredito que um bom desenvolvedor nunca para de aprender. Meu compromisso é evo
 
 **Tem um projeto, uma oportunidade ou uma ideia inovadora? Vamos conversar!**
 
-<a href="https://github.com/SEU_USUARIO">
+<a href="https://github.com/wesleyklinger2-del">
 <img src="https://img.shields.io/badge/GitHub-Explore%20meus%20projetos-00C9FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
